@@ -1,0 +1,81 @@
+Static Website Downloader
+
+A Python script that automatically downloads entire static websites for offline viewing using wget.
+
+Features
+
+· 🌐 Website Mirroring: Downloads complete websites with all assets
+· 🔗 Link Conversion: Converts links for local offline browsing
+· 📁 Automatic Organization: Creates organized folders for each domain
+· ⚡ Dependency Management: Automatically installs wget if missing
+· 🛡️ URL Validation: Ensures valid website URLs before downloading
+
+Requirements
+
+· Python 3.x
+· Linux/Unix-based system
+· Internet connection
+
+Installation
+
+1. Clone or download the script to your local machine
+2. Ensure Python 3 is installed on your system
+3. The script will automatically check for and install wget if needed
+
+Usage
+
+Run the script from your terminal:
+
+```bash
+python3 website_downloader.py
+```
+
+When prompted:
+
+1. Enter the full URL of the website you want to download
+2. If wget is not installed, enter your package manager (apt, yum, or pacman)
+
+What It Downloads
+
+· HTML pages
+· CSS stylesheets
+· JavaScript files
+· Images and other media
+· Required assets for proper offline viewing
+
+Output
+
+The script creates a folder named after the domain (e.g., example_com for example.com) containing the entire downloaded website structure with converted links for local browsing.
+
+Supported Package Managers
+
+· apt (Debian/Ubuntu)
+· yum (Red Hat/CentOS)
+· pacman (Arch Linux)
+
+Example
+
+```bash
+$ python3 website_downloader.py
+
+--- Static Website Downloader ---
+
+Enter website URL: https://example.com
+
+Downloading website into: example_com
+Running: wget -P example_com --mirror --recursive --no-clobber --page-requisites --convert-links --adjust-extension --no-parent https://example.com
+
+Download completed successfully! 🎉
+Website saved to folder: example_com
+```
+
+Notes
+
+· Works best with static websites
+· May not capture dynamically generated content
+· Respects robots.txt and download limitations
+· Creates a complete mirror suitable for offline browsing
+
+License
+
+Open source - feel free to modify and distribute.
